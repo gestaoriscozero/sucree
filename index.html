@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Diagnóstico Google · Sucrée Confeitaria Artesanal</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="description" content="Sucrée Confeitaria Artesanal: quem procura confeitaria no São Mateus ainda não encontra vocês no Google. O plano do GRZ para mudar isso.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GRZ · Gestão Risco Zero">
+<meta property="og:title" content="Diagnóstico Google · Sucrée Confeitaria Artesanal">
+<meta property="og:description" content="Sucrée Confeitaria Artesanal: quem procura confeitaria no São Mateus ainda não encontra vocês no Google. O plano do GRZ para mudar isso.">
+<meta property="og:image" content="https://gestaoriscozero.github.io/sucree/og-sucree.jpg">
+<meta property="og:image:secure_url" content="https://gestaoriscozero.github.io/sucree/og-sucree.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo do GRZ · Gestão Risco Zero">
+<meta property="og:image" content="https://gestaoriscozero.github.io/sucree/og-sucree-sq.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="600">
+<meta property="og:image:height" content="600">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://gestaoriscozero.github.io/sucree/og-sucree.jpg">
+<link rel="icon" type="image/svg+xml" href="grz-icon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="og-sucree-sq.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0b0e15;--card:#151a24;--card2:#1b2130;--line:#283040;--tx:#f3f5f9;--mut:#9aa3b5;--dim:#6b7387;--brand:#7b6cf6;--brand2:#a99ff9;--ok:#22c55e;--warn:#f97316;--bad:#ef4444;--badbg:#2a1719;--okbg:#122a1c;--ease:cubic-bezier(.16,1,.3,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-snap-type:y proximity;scroll-behavior:smooth;background:var(--bg)}
+body{background:var(--bg);color:var(--tx);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.45;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px max(16px,env(safe-area-inset-right,0px)) 12px max(16px,env(safe-area-inset-left,0px));background:rgba(11,14,21,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;letter-spacing:-.02em}
+.bot{width:26px;height:26px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#3fd3ff,#1290d8);display:grid;place-items:center}
+.logo small{font-weight:500;font-size:12px;color:var(--mut);letter-spacing:0}
+.dots{display:flex;gap:6px}.dots a{width:8px;height:8px;border-radius:50%;background:var(--line);transition:background .3s var(--ease),transform .3s var(--ease)}.dots a.on{background:var(--brand);transform:scale(1.3)}
+.slide{min-height:calc(100svh - 51px);scroll-snap-align:start;display:flex;flex-direction:column;justify-content:center;padding:48px max(16px,env(safe-area-inset-right,0px)) 48px max(16px,env(safe-area-inset-left,0px));border-bottom:1px solid #141925}
+.in{width:100%;max-width:1040px;margin:0 auto}
+.lab{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin-bottom:14px}
+.n{font-variant-numeric:tabular-nums}
+h1{font-size:clamp(34px,6vw,64px);font-weight:800;letter-spacing:-.035em;line-height:1.05}
+h2{font-size:clamp(26px,4.2vw,44px);font-weight:800;letter-spacing:-.03em;line-height:1.1;margin-bottom:14px}
+p.lead{font-size:clamp(16px,1.8vw,20px);color:var(--mut);max-width:680px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(18px,3vw,32px)}
+.grid{display:grid;gap:16px;margin-top:28px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+.big{font-size:clamp(56px,10vw,112px);font-weight:800;letter-spacing:-.05em;line-height:.95}
+.c-ok{color:var(--ok)}.c-warn{color:var(--warn)}.c-bad{color:var(--bad)}.c-brand{color:var(--brand2)}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:6px 12px;border-radius:999px;border:1px solid}
+.pill.bad{color:#ff8a8a;border-color:#5a2328;background:var(--badbg)}.pill.warn{color:#ffb27a;border-color:#5a3a1c;background:#2a1d12}.pill.ok{color:#6ee79a;border-color:#1f5a35;background:var(--okbg)}
+.cover .meta{margin-top:24px;color:var(--mut);font-size:15px}
+.cover .tag{color:var(--brand2);font-weight:700;letter-spacing:.14em;font-size:13px;text-transform:uppercase;margin-bottom:18px}
+.hero-quote{font-size:clamp(30px,5.2vw,58px);font-weight:800;letter-spacing:-.035em;line-height:1.1}
+.hero-quote .b{color:var(--bad)}
+/* mapa */
+.map{position:relative;border-radius:18px;overflow:hidden;background:#1a2130;aspect-ratio:4/3;border:1px solid var(--line)}
+.map svg{width:100%;height:100%;display:block}
+.res{display:flex;gap:12px;align-items:center;padding:12px 14px;border-radius:14px;background:var(--card2);border:1px solid var(--line);margin-top:8px;font-size:15px}
+.res b{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--brand);font-size:13px;flex:none}
+.res.hid{opacity:.45;border-style:dashed}.res.me{border-color:var(--bad);background:var(--badbg);opacity:1}.res.me b{background:var(--bad)}
+.fold{text-align:center;color:var(--dim);font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding:10px 0;border-top:1px dashed var(--line);margin-top:12px}
+/* barras */
+.bars{display:flex;flex-direction:column;gap:12px;margin-top:8px}
+.bar{display:grid;grid-template-columns:minmax(110px,180px) 1fr;gap:12px;align-items:center;font-size:14px}
+.bar .t{height:30px;border-radius:8px;background:#0f131c;position:relative}
+.bar .f{height:100%;border-radius:8px;background:#3a4256;display:flex;align-items:center;justify-content:flex-end;padding-right:8px;font-weight:700;font-size:13px;min-width:34px;transform-origin:left;transition:transform 1s var(--ease)}
+.bar.me .f{background:var(--bad);justify-content:flex-start;padding-left:8px}
+.bar.me .nm{color:#ff8a8a;font-weight:700}
+.bars.pre .f{transform:scaleX(0)}
+.rev{background:var(--card2);border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:12px}
+.stars{color:#f5c542;letter-spacing:2px;font-size:14px}
+.rev q{font-size:16px;font-weight:500}
+.noans{font-size:12px;font-weight:700;color:#ff8a8a;letter-spacing:.08em;text-transform:uppercase;display:flex;gap:6px;align-items:center;margin-top:auto}
+.item{display:flex;gap:14px;align-items:flex-start;padding:16px 18px;border-radius:16px;border:1px solid}
+.item.bad{background:var(--badbg);border-color:#6b2a2f}.item.ok{background:var(--okbg);border-color:#1f6a3b}.item.warn{background:#24190f;border-color:#6a4220}
+.ic{width:26px;height:26px;border-radius:50%;flex:none;display:grid;place-items:center;font-weight:800;font-size:14px;color:#0b0e15}
+.bad .ic{background:var(--bad)}.ok .ic{background:var(--ok)}.warn .ic{background:var(--warn)}
+.item h4{font-size:17px;font-weight:600}.item p{font-size:14px;color:var(--mut);margin-top:2px}
+.ring{width:190px;height:190px;position:relative;margin:0 auto}
+.ring svg{transform:rotate(-90deg);width:100%;height:100%}
+.ring .v{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
+.ring .v b{font-size:64px;font-weight:800;letter-spacing:-.04em;line-height:1}.ring .v span{font-size:12px;font-weight:700;letter-spacing:.18em}
+.arc{transition:stroke-dashoffset 1.4s var(--ease)}
+.plan{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;padding:16px 18px;background:var(--card2);border:1px solid var(--line);border-radius:16px}
+.plan .k{width:34px;height:34px;border-radius:10px;background:#2a2550;color:var(--brand2);display:grid;place-items:center;font-weight:800}
+.plan h4{font-size:16px;font-weight:600}.plan p{font-size:13px;color:var(--mut)}
+.proj{display:flex;align-items:center;justify-content:center;gap:clamp(12px,3vw,28px);margin-top:8px}
+.proj .arrow{color:var(--brand2);font-size:36px}
+.cta{display:inline-flex;align-items:center;gap:10px;background:var(--brand);color:#fff;font-weight:700;padding:16px 26px;border-radius:14px;font-size:17px;margin-top:28px}
+.note{font-size:12px;color:var(--dim);margin-top:14px}
+.svc{display:flex;gap:14px;padding:16px 18px;background:var(--card2);border:1px solid var(--line);border-radius:16px}
+.svc .k{width:34px;height:34px;border-radius:10px;background:#2a2550;color:var(--brand2);display:grid;place-items:center;font-weight:800;flex:none}
+.svc h4{font-size:16px;font-weight:600}.svc p{font-size:14px;color:var(--mut);margin-top:2px}.svc p.fix{color:#6ee79a;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-top:6px}
+.fl{display:flex;gap:14px;align-items:center;flex-wrap:wrap}.split{display:flex;flex-direction:column;gap:10px;flex:1;min-width:min(100%,280px)}
+.lane{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.node{padding:9px 13px;border-radius:12px;background:var(--card2);border:1px solid var(--line);font-size:14px;font-weight:600}
+.node.ok{border-color:#1f6a3b;background:var(--okbg);color:#6ee79a}.node.br{border-color:var(--brand);background:#1d1a3a;color:var(--brand2)}
+.ar{color:var(--dim)}.tagl{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;width:100%}.tagl.ok{color:var(--ok)}.tagl.warn{color:var(--warn)}
+.goal{display:grid;grid-template-columns:auto 1fr auto;gap:20px;align-items:center}
+.track{height:6px;border-radius:6px;background:linear-gradient(90deg,var(--bad),var(--warn),var(--brand));position:relative}
+.track .step{position:absolute;left:50%;top:14px;transform:translateX(-50%);font-size:12px;font-weight:600;color:var(--mut);white-space:nowrap}
+.track::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:14px;border-radius:50%;background:var(--warn);transform:translate(-50%,-50%);border:3px solid var(--card)}
+.phone{width:min(100%,290px);margin:0 auto;padding:10px;border-radius:40px;background:#05070b;border:1px solid #2e3546;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.scr{border-radius:30px;overflow:hidden;aspect-ratio:9/19;background:var(--bg)}.scr img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.price{max-width:560px;margin:0 auto;text-align:center;border-color:var(--brand);box-shadow:0 0 0 1px var(--brand),0 20px 60px rgba(123,108,246,.18)}
+.pv{font-size:clamp(56px,10vw,96px);font-weight:800;letter-spacing:-.04em;line-height:1}.pv small{font-size:.32em;color:var(--mut);font-weight:600;letter-spacing:0;margin:0 6px}
+.stagger>*{transition:transform .7s var(--ease)}
+@media (max-width:520px){.bar{grid-template-columns:1fr;gap:4px}.plan{grid-template-columns:auto 1fr}.plan .pill{grid-column:2;justify-self:start}.ring{width:160px;height:160px}.ring .v b{font-size:52px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.bars.pre .f{transform:none}}
+
+/* Seção de solução: virada de clima, violeta profundo com brilho quente */
+.slide.sol{--bg:#160f33;--card:rgba(255,255,255,.06);--card2:rgba(255,255,255,.07);--line:rgba(196,181,253,.22);--tx:#f6f3ff;--mut:#cfc6f5;--dim:#a99fd6;--okbg:rgba(34,197,94,.14);--brand:#a78bfa;--brand2:#c4b5fd;
+  color:var(--tx);border-bottom-color:rgba(196,181,253,.12);
+  background:radial-gradient(900px 520px at 10% 0%,rgba(139,92,246,.45) 0%,rgba(139,92,246,0) 62%),radial-gradient(800px 480px at 100% 100%,rgba(251,146,60,.28) 0%,rgba(251,146,60,0) 60%),linear-gradient(160deg,#1d1446 0%,#160f33 55%,#1a1236 100%)}
+.slide.sol .svc,.slide.sol .card{backdrop-filter:blur(6px);box-shadow:0 12px 34px rgba(10,5,30,.35)}
+.slide.sol .svc .k{background:rgba(167,139,250,.22);color:#ddd6fe}
+.slide.sol .svc p.fix{color:#86efac}
+.slide.sol .node{background:rgba(255,255,255,.08);color:var(--tx)}
+.slide.sol .node.ok{border-color:rgba(134,239,172,.45);background:rgba(34,197,94,.14);color:#86efac}
+.slide.sol .node.br{border-color:#a78bfa;background:rgba(167,139,250,.18);color:#ddd6fe}
+.slide.sol .price{background:linear-gradient(180deg,rgba(255,255,255,.10),rgba(167,139,250,.10));box-shadow:0 0 0 2px #a78bfa,0 24px 80px rgba(167,139,250,.35)}
+.slide.sol [style*="#1d1a3a"]{background:rgba(167,139,250,.18)!important;border-color:rgba(196,181,253,.35)!important;color:#ddd6fe!important}
+.slide.sol .phone{box-shadow:0 30px 90px rgba(0,0,0,.55),0 0 0 1px rgba(196,181,253,.25)}
+.steps-start{list-style:none;counter-reset:st;margin:12px 0 0;padding:0;display:grid;gap:12px}
+.steps-start li{counter-increment:st;display:grid;grid-template-columns:30px 1fr;column-gap:12px}
+.steps-start li::before{content:counter(st);grid-row:span 2;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;font-weight:800;background:rgba(167,139,250,.22);color:#ddd6fe}
+.steps-start b{font-weight:700;color:var(--tx)}.steps-start span{color:var(--mut);font-size:14px}
+.cta{text-decoration:none;cursor:pointer}.cta:hover{filter:brightness(1.08)}.cta:focus-visible{outline:2px solid #ddd6fe;outline-offset:3px}
+.dots{display:flex;gap:8px;margin:18px 0 4px;flex-wrap:wrap}.dot{width:22px;height:22px;border-radius:50%}.dot.r{background:#ef4444}.dot.g{background:#22c55e}
+.bar.me .f{background:var(--ok);color:#0b0e15;justify-content:flex-end;padding-right:8px}.bar.me .nm{color:#6ee79a}</style>
+<style>.chk{list-style:none;display:grid;gap:8px;margin-top:14px}.chk li{display:flex;gap:10px;align-items:center;font-size:15px}.chk li::before{content:"✕";width:22px;height:22px;border-radius:50%;background:var(--bad);color:#0b0e15;font-weight:800;font-size:12px;display:grid;place-items:center;flex:none}.src{font-size:12px;color:var(--dim);margin-top:10px}</style>
+</head>
+<body>
+<header class="top">
+  <div class="logo"><img src="grz-icon.svg" alt="GRZ" width="30" height="30" style="display:block;width:30px;height:30px">GRZ <small>Gestão Risco Zero</small></div>
+  <nav class="dots" aria-label="Slides"></nav>
+</header>
+<main>
+<section class="slide cover" id="s1"><div class="in">
+  <div style="display:flex;align-items:center;gap:14px;margin-bottom:26px"><img src="grz-icon.svg" alt="GRZ" width="72" height="72" style="width:72px;height:72px;filter:drop-shadow(0 8px 24px rgba(18,190,226,.35))"><div><div style="font-weight:800;font-size:30px;letter-spacing:-.5px;line-height:1">GRZ</div><div style="font-size:14px;opacity:.75;margin-top:4px">Gestão Risco Zero · KeepCoding</div></div></div>
+  <div class="tag">Diagnóstico Google · 03/12/2026</div>
+  <h1>Sucrée Confeitaria Artesanal<br><span style="color:var(--mut)">Juiz de Fora</span></h1>
+  <p class="meta">R. São Mateus, 1281 · São Mateus · Juiz de Fora/MG</p>
+  <p class="hero-quote" style="font-size:clamp(22px,3.4vw,34px);margin-top:28px">Quem busca “confeitaria perto de mim” no São Mateus<br><span class="c-bad">ainda não encontra a Sucrée.</span></p>
+  <p class="meta">Preparado para a Sucrée · por KeepCoding</p>
+</div></section>
+<section class="slide" id="s2"><div class="in">
+  <div class="lab">A conclusão em uma frase</div>
+  <p class="hero-quote">O produto já ganhou a cidade.<br><span class="c-bad">O Google ainda não sabe disso.</span></p>
+  <div class="grid g3">
+    <div class="card"><div class="lab">Perfil no Google Maps</div><div class="big c-bad">Não</div><p class="src">não encontramos uma ficha da Sucrée</p></div>
+    <div class="card"><div class="lab">Avaliações no Google</div><div class="big c-bad n">0</div><p class="src">sem perfil, não há onde avaliar</p></div>
+    <div class="card"><div class="lab">Concursos em 2026</div><div class="big c-ok n">2</div><p class="src">Pé de Café e JF Sabor</p></div>
+  </div>
+</div></section>
+
+<section class="slide" id="s3"><div class="in">
+  <span class="pill ok">O que já está bom</span>
+  <h2 style="margin-top:14px">Nem um ano de casa, e já está no circuito</h2>
+  <p class="lead">A Sucrée abriu em 2026 e já participa dos dois eventos gastronômicos que mais movimentam Juiz de Fora.</p>
+  <div class="grid g2" style="gap:12px">
+    <div class="item ok"><span class="ic">✓</span><div><h4>Concurso Pé de Café 2026</h4><p>Cold brew com laranja, mini croissant com creme de gouda e entremet de café.</p></div></div>
+    <div class="item ok"><span class="ic">✓</span><div><h4>JF Sabor 2026</h4><p>Com a sobremesa Nuvem Tropical.</p></div></div>
+    <div class="item ok"><span class="ic">✓</span><div><h4>Cardápio que dá vontade de fotografar</h4><p>Cafés, croissants, quiches e doces artesanais.</p></div></div>
+    <div class="item ok"><span class="ic">✓</span><div><h4>Instagram ativo</h4><p>@sucree.confeitariaartesanal</p></div></div>
+  </div>
+</div></section>
+
+<section class="slide" id="s4"><div class="in">
+  <span class="pill bad">Ponto crítico</span>
+  <h2 style="margin-top:14px">O evento acaba. A busca continua.</h2>
+  <p class="lead">Quem provou a Sucrée no Pé de Café ou no JF Sabor e procura no Google Maps depois não encontra endereço, horário nem rota. Essa visita se perde.</p>
+  <div class="card" style="margin-top:24px">
+    <div class="lab">O que o cliente vê hoje ao buscar a Sucrée no Google</div>
+    <ul class="chk"><li>Sem ficha no mapa</li><li>Sem botão “Como chegar”</li><li>Sem horário de funcionamento</li><li>Sem fotos dos doces</li><li>Sem avaliações para convencer quem não conhece</li></ul>
+  </div>
+</div></section>
+
+<section class="slide" id="s5"><div class="in">
+  <span class="pill warn">Concorrência</span>
+  <h2 style="margin-top:14px">Os vizinhos já estão no mapa</h2>
+  <p class="lead">No São Mateus, quem busca café e doce encontra primeiro quem tem perfil no Google, como o Bohème Café, o Café São Mateus, a Regaliz Confeitaria e a Maxi Pão. A Maxi Pão do bairro passa de mil avaliações.</p>
+  <div class="item bad" style="margin-top:24px"><span class="ic">!</span><div><h4>Sem perfil, a Sucrée não entra na disputa</h4><p>No Google Maps, a vaga é de quem aparece, e não de quem tem o melhor croissant.</p></div></div>
+</div></section>
+
+<section class="slide" id="s6"><div class="in">
+  <div class="lab">Plano de ação</div>
+  <h2>Do zero ao mapa</h2>
+  <div class="grid" style="gap:10px"><div class="plan"><span class="k">1</span><div><h4>Criar e verificar o perfil no Google Meu Negócio</h4><p>Categoria “Confeitaria”, endereço e telefone</p></div><span class="pill bad">Urgente</span></div><div class="plan"><span class="k">2</span><div><h4>Cadastrar horário, cardápio e link do Instagram</h4><p>seg a sáb · encomendas</p></div><span class="pill warn">Impacto alto</span></div><div class="plan"><span class="k">3</span><div><h4>Subir fotos dos doces, da vitrine e da fachada</h4><p>15 a 20 fotos para começar</p></div><span class="pill warn">Impacto alto</span></div><div class="plan"><span class="k">4</span><div><h4>Pedir as primeiras avaliações aos clientes fiéis</h4><p>meta: 20 avaliações em 60 dias</p></div><span class="pill warn">Impacto alto</span></div><div class="plan"><span class="k">5</span><div><h4>Publicar as conquistas do Pé de Café e do JF Sabor no perfil</h4><p>prova de qualidade</p></div><span class="pill ok">Impacto médio</span></div></div>
+</div></section>
+
+<section class="slide sol" id="s7"><div class="in">
+  <div class="lab">A solução</div>
+  <h2>O que o GRZ faz pela Sucrée</h2>
+  <div class="grid g2" style="gap:12px"><div class="svc"><span class="k">1</span><div><h4>Perfil no Google criado e verificado</h4><p>Ficha completa: categoria, endereço, horário, cardápio e fotos.</p><p class="fix">Resolve: a Sucrée fora do mapa</p></div></div><div class="svc"><span class="k">2</span><div><h4>Site profissional com SEO</h4><p>Confeitaria artesanal, croissant e café especial no São Mateus.</p><p class="fix">Reforça: aparecer nas buscas</p></div></div><div class="svc"><span class="k">3</span><div><h4>Link de avaliação pronto para o WhatsApp</h4><p>Quem já é fã vira avaliação no Google.</p><p class="fix">Resolve: zero avaliações</p></div></div><div class="svc"><span class="k">4</span><div><h4>Fotos periódicas dos doces e novidades</h4><p>O cardápio à vista de quem busca.</p><p class="fix">Resolve: perfil sem vitrine</p></div></div><div class="svc" style="grid-column:1/-1"><span class="k">5</span><div><h4>Resposta a todas as avaliações</h4><p>Os elogios recebem resposta automática. As avaliações fora do padrão a Sucrée aprova antes do envio.</p><p class="fix">Resolve: reputação desde o primeiro dia</p></div></div></div>
+  <div class="card flow" style="margin-top:16px"><div class="lab">Como funciona a resposta às avaliações</div><div class="fl"><div class="node">⭐ Avaliação chega</div><div class="split"><div class="lane"><span class="tagl ok">Elogio</span><div class="node">GRZ agradece sozinho</div><span class="ar">→</span><div class="node ok">Enviada</div></div><div class="lane"><span class="tagl warn">Fora do padrão</span><div class="node">GRZ prepara a resposta</div><span class="ar">→</span><div class="node br">Sucrée aprova no celular</div><span class="ar">→</span><div class="node ok">Enviada</div></div></div></div></div>
+</div></section>
+
+<section class="slide sol" id="s8"><div class="in">
+  <span class="pill" style="color:var(--brand2);border-color:#3b3570;background:#1d1a3a">Nossa meta</span>
+  <h2 style="margin-top:14px">Aparecer para quem busca doce no São Mateus</h2>
+  <div class="card" style="margin-top:28px"><div class="goal"><div><div class="lab">Hoje</div><div class="big c-bad">fora</div></div><div class="track"><span class="step">perfil + fotos + avaliações</span></div><div><div class="lab">Meta</div><div class="big c-brand">top 3</div></div></div></div>
+  <p class="note">É o nosso objetivo, não uma garantia: a posição depende do Google, dos clientes e dos concorrentes.</p>
+</div></section>
+<section class="slide sol" id="sP"><div class="in">
+  <div class="lab" style="text-align:center">Investimento</div>
+  <div class="card price">
+    <div class="lab c-brand">GRZ completo · tudo incluso</div>
+    <div class="pv n"><small>R$</small>99,90<small>/mês</small></div>
+    <p class="lead" style="margin:6px auto 0">Inclui a criação do perfil no Google, o site, fotos, link de avaliação e respostas.</p>
+    <div class="item ok" style="text-align:left;margin-top:22px"><span class="ic">✓</span><div><h4>Sem contrato de fidelidade</h4><p>Quer parar? Avisa no próprio app e para de pagar. Sem taxa, sem multa, sem letra miúda.</p></div></div>
+    <a class="cta cta-price" href="https://pay.keepcoding.ai/p/grz" target="_blank" rel="noopener" style="display:inline-flex;margin-top:22px">Quero começar →</a>
+    <p style="margin-top:10px;font-size:13px;color:var(--mut)">Pix, boleto ou cartão · pagamento seguro pelo Asaas</p>
+  </div>
+  <p class="lead" style="text-align:center;margin:22px auto 0">Menos de R$ 3,40 por dia. Poucas encomendas novas por mês já pagam o investimento.</p>
+</div></section>
+
+<section class="slide sol" id="sZ"><div class="in" style="text-align:center">
+  <div class="logo" style="justify-content:center;font-size:40px"><img src="grz-icon.svg" alt="GRZ" width="56" height="56" style="display:block;width:56px;height:56px">GRZ</div>
+  <p class="lead" style="margin:12px auto 0">Gestão Risco Zero · KeepCoding</p>
+  <p class="hero-quote" style="font-size:clamp(26px,4.4vw,46px);margin-top:36px">A Sucrée já tem o sabor.<br><span class="c-brand">Vamos colocar ela no mapa?</span></p>
+  <a class="cta" href="https://pay.keepcoding.ai/p/grz" target="_blank" rel="noopener">Quero começar →</a>
+  <p class="note">Levantamento feito pelo GRZ em 03/12/2026, com buscas públicas no Google e na internet.</p>
+</div></section>
+</main>
+<script>
+(function(){
+  var slides=[].slice.call(document.querySelectorAll('.slide')),nav=document.querySelector('.dots');
+  slides.forEach(function(s,i){var a=document.createElement('a');a.href='#'+s.id;a.setAttribute('aria-label','Slide '+(i+1));nav.appendChild(a);});
+  var dots=nav.children;dots[0]&&dots[0].classList.add('on');
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var i=slides.indexOf(e.target);for(var k=0;k<dots.length;k++)dots[k].classList.toggle('on',k===i);}})},{threshold:.5});slides.forEach(function(s){io.observe(s)});}
+  document.addEventListener('keydown',function(e){var cur=[].indexOf.call(dots,nav.querySelector('.on'));
+    if(e.key==='ArrowDown'||e.key==='PageDown'){e.preventDefault();slides[Math.min(cur+1,slides.length-1)].scrollIntoView();}
+    if(e.key==='ArrowUp'||e.key==='PageUp'){e.preventDefault();slides[Math.max(cur-1,0)].scrollIntoView();}});
+})();
+</script>
+</body>
+</html>
